@@ -1,0 +1,34 @@
+output "eDP-1" {
+    scale 1.175
+    position x=255 y=1440
+    focus-at-startup
+    background-color "#79627c"
+    backdrop-color "#352a34"
+}
+
+output "LG Electronics LG ULTRAGEAR 309MAQQF7C36" {
+    variable-refresh-rate
+    // mode "2560x1440@143.973"
+    position x=0 y=0
+    scale 1.0
+}
+
+
+output "LG Electronics LG ULTRAGEAR 306MAVD70575" {
+    variable-refresh-rate
+    // mode "2560x1440@143.973"
+    position x=0 y=0
+    scale 1.0
+}
+
+output "Dell Inc. DELL P2314H J8J3155LAV3L" {
+    position x=2944 y=360
+}
+
+output "Dell Inc. DELL P2314H X87P051H38AB" {
+    position x=1024 y=360
+}
+
+output "Wacom Tech Wacom One 13 2GQ0171002104" {
+    position x=2175 y=1440
+}

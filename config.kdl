@@ -1,0 +1,15 @@
+
+// Settings that influence how windows are positioned and sinclude "env.kdl"
+include "keybinds.kdl"
+include "monitors.kdl"
+include "startup.kdl"
+include "layout.kdl"
+
+// A few configs that doesn't really have a category
+
+// You can change the path where screenshots are saved.
+// A ~ at the front will be expanded to the home directory.
+// The path is formatted with strftime(3) to give you the screenshot date and time.
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+

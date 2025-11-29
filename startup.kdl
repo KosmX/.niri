@@ -1,0 +1,24 @@
+
+
+// Add lines like this to spawn processes at startup.
+// Note that running niri as a session supports xdg-desktop-autostart,
+// which may be more convenient to use.
+// See the binds section below for more spawn examples.
+
+// This line starts waybar, a commonly used bar for Wayland compositors.
+spawn-at-startup "waybar"
+
+//spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "niri"
+spawn-at-startup "sh" "-c" "wl-paste --type text --watch cliphist -max-items 36 store"
+spawn-at-startup "sh" "-c" "wl-paste --type image --watch cliphist -max-items 36 store"
+spawn-at-startup "udiskie"
+spawn-at-startup "wpaperd"
+spawn-at-startup "swaync"
+// spawn-at-startup "xwayland-satellite" ":1" now managed by Niri :)
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
+spawn-at-startup "nm-applet"
+spawn-at-startup "sh" "-c" "XDG_MENU_PREFIX=arch- kbuildsycoca6"
+spawn-at-startup "sh" "-c" "openrgb -d 'G733 Gaming Headset' -m off"
+
+
+spawn-at-startup "sh" "-c" "/usr/bin/swayidle -w timeout 601 'niri msg action power-off-monitors' timeout 600 'pidof hyprlock || hyprlock' before-sleep 'pidof hyprlock || hyprlock'"
